@@ -1,0 +1,205 @@
+.canvas {
+  background-color: black;
+  display: block;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+body {
+  background-color: #333;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+.score {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-family: Arial, sans-serif;
+}
+.game-over {
+  color: red;
+  font-size: 32px;
+  text-align: center;
+  margin-top: 20px;
+  display: none;
+}
+.mobile-controls {
+  display: none;
+  margin-top: 20px;
+  width: 200px;
+  height: 200px;
+  position: relative;
+}
+.dpad {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  margin: 0 auto;
+}
+.dpad-btn {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+.dpad-btn:active {
+  background-color: rgba(255, 255, 255, 0.6);
+}
+.dpad-up {
+  top: 0;
+  left: 50px;
+}
+.dpad-down {
+  bottom: 0;
+  left: 50px;
+}
+.dpad-left {
+  left: 0;
+  top: 50px;
+}
+.dpad-right {
+  right: 0;
+  top: 50px;
+}
+.restart-btn {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* RESPONSIVE FOR ALL DEVICES */
+@media (max-width: 1024px) {
+  .mobile-controls {
+    display: block;
+  }
+  .canvas {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+}
+
+/* For iPad Pro and larger tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .mobile-controls {
+    display: block;
+  }
+  .dpad {
+    width: 200px;
+    height: 200px;
+  }
+  .dpad-btn {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+  }
+  .dpad-up {
+    top: 0;
+    left: 67px;
+  }
+  .dpad-down {
+    bottom: 0;
+    left: 67px;
+  }
+  .dpad-left {
+    left: 0;
+    top: 67px;
+  }
+  .dpad-right {
+    right: 0;
+    top: 67px;
+  }
+}
+
+/* For small tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .mobile-controls {
+    display: block;
+  }
+  .dpad {
+    width: 180px;
+    height: 180px;
+  }
+  .dpad-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 26px;
+  }
+  .dpad-up {
+    top: 0;
+    left: 60px;
+  }
+  .dpad-down {
+    bottom: 0;
+    left: 60px;
+  }
+  .dpad-left {
+    left: 0;
+    top: 60px;
+  }
+  .dpad-right {
+    right: 0;
+    top: 60px;
+  }
+}
+
+/* For very small phones */
+@media (max-width: 480px) {
+  .mobile-controls {
+    display: block;
+  }
+  .dpad {
+    width: 160px;
+    height: 160px;
+  }
+  .dpad-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+  .dpad-up {
+    top: 0;
+    left: 55px;
+  }
+  .dpad-down {
+    bottom: 0;
+    left: 55px;
+  }
+  .dpad-left {
+    left: 0;
+    top: 55px;
+  }
+  .dpad-right {
+    right: 0;
+    top: 55px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  .score {
+    font-size: 20px;
+  }
+}
